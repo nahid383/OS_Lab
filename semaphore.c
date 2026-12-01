@@ -33,7 +33,7 @@ void *fun1(){
     sleep(1);
     shared=x;
     printf("Value of shared variable updated by threas1 is %d\n", shared);
-    // sem_post(&s);
+    sem_post(&s);
 }
 
 void *fun2(){
