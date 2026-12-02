@@ -55,7 +55,7 @@ int main()
         tat[i] = wt[i]+bt[i];
         awt = awt+wt[i];
         atat=atat+tat[i];
-        printf("%d\t\t%d\t\t5d\t\t%d\t\t%d\t\t", i+1, bt[i], pt[i], wt[i], tat[i]);
+        printf("%d\t\t%d\t\t5d\t\t%d\t\t%d\t\t", i+1, bt[i], pr[i], wt[i], tat[i]);
 
     }
 
